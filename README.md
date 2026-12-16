@@ -1,11 +1,6 @@
 # The Agent Hype Is Real. So Is the Mess.
 
-Keynote for [Agent Craft 2026](https://aifortherestofus.live/london-2026/agenda) — a field report on building with AI agents.
-
-- The shift from prompting to systems thinking
-- Three field stops: prompt systems, workflows, and factories/fleets
-- Real examples: a window-washing intake agent, a chief-of-staff agent, and Project Mirror (18 agents building digital twins for a political awards process)
-- The tension between autonomy and delegation, and what it means to build systems worth trusting
+Keynote for [Agent Craft 2026](https://aifortherestofus.live/london-2026/agenda). A field report on building with AI agents: the shift from prompting to systems thinking, across three field stops — prompt systems, workflows, and factories/fleets. Covers real examples including a window-washing intake agent, a chief-of-staff agent, and Project Mirror (18 agents building digital twins for a political awards process), and the tension between autonomy and delegation in systems worth trusting.
 
 Built with [Slidev](https://sli.dev).
 
